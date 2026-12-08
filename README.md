@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Lvying 👋
 
-<!--
-**lvying11/lvying11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Graduate Researcher | Artificial Intelligence & Software Engineering**
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My research focuses on Artificial Intelligence and Software Engineering, with an emphasis on machine learning and software architecture recovery.
+
+## 🔬 Research Interests
+
+- Software Architecture Recovery
+- Graph Neural Networks
+- Representation Learning
+- Machine Learning
+
+## 🚀 Research Projects
+
+### DART — Software Architecture Recovery
+
+**Dual-View Adaptive Representation Learning and Topology-Aware Partition Selection**
+
+DART is a software architecture recovery approach that integrates semantic information with structural dependencies.
+
+**Key Components:**
+- Dual-view adaptive representation learning
+- Node-level semantic-dependency fusion
+- Topology-aware partition selection
+
+## 🛠️ Technologies
+
+- **Programming:** Python
+- **Deep Learning:** PyTorch, PyTorch Geometric
+- **Machine Learning:** Scikit-learn
+- **Tools:** Git, GitHub, Docker, VS Code
+
+## 📫 Contact
+
+- GitHub: [@lvying11](https://github.com/lvying11)
+
+---
+
+*Exploring intelligent methods for software engineering.*
